@@ -1,5 +1,7 @@
 # Medicare Part B payment patterns and review prioritization
 
+**[View the interactive Medicare dashboard](https://medicare-insights-esther.weedyrobin4.chatgpt.site/)** · Compare provider rankings, test five screening thresholds and estimate review time.
+
 **Esther Ibrahim** · Python · SQL · DuckDB · scikit-learn · Streamlit
 
 Which provider services merit a closer look when reviewers have limited time? I compared Medicare payment rates within peer groups and used Isolation Forest to identify unusual combinations of payment and service volume.
