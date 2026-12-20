@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+docs/
+*.parquet
+*.csv
+!threshold_sensitivity.csv
+*.duckdb*
+*.log
+.env*
