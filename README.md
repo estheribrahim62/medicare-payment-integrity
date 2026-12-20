@@ -1,6 +1,6 @@
 # Medicare Part B payment patterns and review prioritization
 
-**[View the interactive Medicare dashboard](https://medicare-insights-esther.weedyrobin4.chatgpt.site/)** · Compare provider rankings, test five screening thresholds and estimate review time.
+**[Open the live Streamlit dashboard](https://esther-ibrahim-medicare.streamlit.app/)** · Explore payment patterns, compare provider groups and see how the two screening methods prioritize reviews.
 
 **Esther Ibrahim** · Python · SQL · DuckDB · scikit-learn · Streamlit
 
